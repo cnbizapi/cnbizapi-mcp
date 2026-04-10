@@ -1,0 +1,17 @@
+export const config = {
+  port: parseInt(process.env.PORT || '3000'),
+  host: process.env.HOST || '0.0.0.0',
+  nodeEnv: process.env.NODE_ENV || 'production',
+  jwtSecret: process.env.JWT_SECRET || 'default_secret',
+  appDbPath: process.env.APP_DB_PATH || './data/app.db',
+  odetaType: process.env.ODETA_TYPE || 'mock',
+  odetaHost: process.env.ODETA_HOST || '',
+  odetaPort: parseInt(process.env.ODETA_PORT || '5432'),
+  odetaUser: process.env.ODETA_USER || '',
+  odetaPassword: process.env.ODETA_PASSWORD || '',
+  odetaDatabase: process.env.ODETA_DATABASE || '',
+  odetaSchema: process.env.ODETA_SCHEMA || 'odeta',
+  freeMonthlyQuota: parseInt(process.env.FREE_MONTHLY_QUOTA || '200'),
+  cacheTtl: parseInt(process.env.CACHE_TTL || '86400'),
+  mcpPort: parseInt(process.env.MCP_PORT || '3001'),
+};

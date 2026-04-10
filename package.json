@@ -1,0 +1,43 @@
+{
+  "name": "@cnbizapi/server",
+  "version": "1.0.0",
+  "description": "ChinaBiz MCP - China Business Intelligence API & MCP Server",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.ts",
+    "mcp": "tsx src/mcp/server.ts"
+  },
+  "keywords": [
+    "china",
+    "business",
+    "api",
+    "mcp",
+    "enterprise",
+    "company"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/cors": "^9.0.0",
+    "@fastify/jwt": "^8.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^4.28.0",
+    "mysql2": "^3.20.0",
+    "node-cache": "^5.1.2",
+    "pg": "^8.20.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.14.0",
+    "@types/pg": "^8.20.0",
+    "@types/uuid": "^9.0.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}
